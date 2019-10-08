@@ -10,17 +10,13 @@ the scratch solving a real-world Big-Data problem for a customer. In the lecture
 Contact:
 Idea and Application: <Name><Surname>, <Name><Surname>, <Name><Surname>...
 Lecture Applied Big Data: dionysios.satikidis@gmail.com, dominik@boesl.org
-Tools:
 
-Crawler-Beispiele:
-https://github.com/aldo-tobler/autocrawler
-https://github.com/egruen/car-miner/blob/master/car_miner.py
+Tools:
 
 D3JS
 https://d3js.org/
 https://github.com/d3/d3
 https://github.com/MrDio/Applied-Big-Data
-
 
 Hochschule der Bayerischen Wirtschaft <YYYY>
 
