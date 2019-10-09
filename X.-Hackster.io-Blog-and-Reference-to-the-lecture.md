@@ -8,7 +8,7 @@ It covers the invention of an own ´Idea and Application from
 the scratch solving a real-world Big-Data problem for a customer. In the lecture the students learn about data processing, web-crawling, Analitics and Visualisation of data, prototyping and scientific analysis in context of Big Data applications.
 
 Contact:
-Idea and Application: <Name><Surname>, <Name><Surname>, <Name><Surname>...
+Idea and Application: <Name><Surname>, <Name><Surname>, <Name><Surname>... <br/>
 Lecture Applied Big Data: dionysios.satikidis@gmail.com, dominik@boesl.org
 
 Tools:
