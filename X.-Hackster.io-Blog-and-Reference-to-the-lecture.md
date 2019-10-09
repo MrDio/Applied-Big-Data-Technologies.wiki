@@ -3,7 +3,7 @@ sections marked with <> should be filled out.
 --
 
 ## Intro
-This project is created in context of the lecture “Applied AI” at the Hochschule der Bayerischen Wirtschaft.
+This project is created in context of the lecture “Applied Big Data” at the Hochschule der Bayerischen Wirtschaft.
 It covers the invention of an own ´Idea and Application from
 the scratch solving a real-world Big-Data problem for a customer. In the lecture the students learn about data processing, web-crawling, Analitics and Visualisation of data, prototyping and scientific analysis in context of Big Data applications.
 
